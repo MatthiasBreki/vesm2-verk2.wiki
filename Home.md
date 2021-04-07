@@ -1,1 +1,1 @@
-[skynjari myndband](https://youtu.be/RgR51kIjooc)
+[skynjari hlekkur](https://www.youtube.com/watch?v=RgR51kIjooc&ab_channel=MatthiasBreki)
